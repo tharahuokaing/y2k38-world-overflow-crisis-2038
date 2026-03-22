@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- 🚨 Y2K38 HOLOGRAM DASHBOARD v1.2 - GLOBAL TRILLION FIX & FULL ASEAN LANGUAGES -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🚨 Y2K38 OVERFLOW CRISIS 2038 | WORLDWIDE MITIGATION</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="holo-overlay"></div>
+  
+  <audio id="holo-sound" loop preload="auto">
+    <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBSMPwR5/DYkEDFF39/PT0jA=" type="audio/wav">
+  </audio>
+
+  <div class="container">
+    <header>
+      <h1>🚨 Y2K38 OVERFLOW CRISIS 2038</h1>
+      <p><strong>CRITICAL ALERT:</strong> <span id="countdown">4321 days</span> to <strong>2038-01-19 03:14:07 UTC</strong> | GLOBAL SYSTEM COLLAPSE IMMINENT</p>
+      <p>POST-Y2K38 Overflow Projections 2026-2038+ | Worldwide including Space | CLASSIFIED</p>
+      <p><strong>🛡️ SECURITY LEVEL: TOP SECRET</strong> | Analysis: Huokaing Thara</p>
+    </header>
+
+    <section>
+      <h2>💰 WORLDWIDE Y2K38 MITIGATION COST (USD Billions)</h2>
+      <table id="projection-table">
+        <thead>
+          <tr>
+            <th>Phase</th>
+            <th>Timeline</th>
+            <th>Mitigation Cost</th>
+            <th style="color:#f00;font-size:1.3em">🛑 Residual Risk / Overflow</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="charts-grid">
+      <div class="chart-container">
+        <h3>📈 Pre/Post-Y2K38 Cost</h3>
+        <canvas id="costChart"></canvas>
+      </div>
+      <div class="chart-container">
+        <h3>💥 2038 Residual Risk Stack</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+    </section>
+
+    <section id="feed-container">
+      <h3>🔴 LIVE: Y2K38 Threat Analysis | Huokaing Thara Research</h3>
+      <ul id="feed-list">Loading secure feed...</ul>
+    </section>
+
+    <div class="collapse-timeline">
+      <h3>⚠️ 2038 GLOBAL COLLAPSE SEQUENCE</h3>
+      <div class="timeline-items">
+        <div class="timeline-item critical">
+          <span class="date">2038-01-19 03:14:07 UTC</span>
+          <div>💀 UNIX EPOCH OVERFLOW - 32-bit systems FAIL WORLDWIDE</div>
+        </div>
+        <div class="timeline-item critical">
+          <span class="date">2038 Q1</span>
+          <div>🚨 EMERGENCY FUNDING: $200B activated globally</div>
+        </div>
+        <div class="timeline-item danger">
+          <span class="date">2038 Q2-Q4</span>
+          <div>🌍 GLOBAL INFRASTRUCTURE AND SPACE SYSTEMS REPAIR - $500B</div>
+        </div>
+        <div class="timeline-item danger">
+          <span class="date">2039-2040</span>
+          <div>⚡ REMAINING EMERGENCY MITIGATION - $300B TOTAL WORLDWIDE</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const projections = [
+      { phase: "2026", timeline: "Global audit & risk mapping (gov, banking, telecom, space)", cost: 120000000000, overflow: 0 },
+      { phase: "2027", timeline: "Infrastructure & satellite upgrades", cost: 220000000000, overflow: 0 },
+      { phase: "2028", timeline: "Embedded systems replacement (aviation, transport, IoT)", cost: 260000000000, overflow: 0 },
+      { phase: "2029-2035", timeline: "Testing, redundancy & global coordination", cost: 200000000000, overflow: 0 },
+      { phase: "2036-2038", timeline: "Final migration & emergency readiness worldwide", cost: 200000000000, overflow: 100000000000 }
+    ];
+
+    const tableNarration = {
+      en: [
+        "CLASSIFIED: Worldwide Y2K38 mitigation projections loading.",
+        "2026 audit phase: $120B USD global systems & space assessment.",
+        "2027 infrastructure upgrades: $220B USD including satellites.",
+        "2028 embedded system replacement: $260B USD aviation, transport, IoT.",
+        "2029-2035 testing & global coordination: $200B USD.",
+        "2036-2038 final migration & emergency readiness: $200B USD.",
+        "Total projected cost: $1 TRILLION USD worldwide.",
+        "Residual overflow risk minimized if mitigation succeeds."
+      ],
+      km: [
+        "សម្ងាត់៖ ការព្យាករណ៍ការពារ Y2K38 សកលកំពុងផ្ទុក។",
+        "2026 ដំណាក់កាលត្រួតពិនិត្យ: 120 ពានលានដុល្លារសកល និងអនាគតអាវយន្ត។",
+        "2027 ការវិវឌ្ឍហិរញ្ញវត្ថុ និងផ្កាយសំរាប់ប្រព័ន្ធ: 220 ពានលានដុល្លារ។",
+        "2028 ប្តូរសារព័ត៌មានបង្កប់: 260 ពានលានដុល្លារ។",
+        "2029-2035 ការធ្វើតេស្ត និងសម្របសម្រួលសកល: 200 ពានលានដុល្លារ។",
+        "2036-2038 ការផ្លាស់ប្តូរចុងក្រោយ និងភាពរួសរាយ: 200 ពានលានដុល្លារ។",
+        "តម្លៃសរុប: 1 ទ្រីលាន USD សកល។",
+        "ហានិភ័យទាបបំផុត ប្រសិនបើការពារជោគជ័យ។"
+      ],
+      id: [
+        "RAHASIA: Proyeksi mitigasi Y2K38 global sedang dimuat.",
+        "2026 audit global: $120B USD sistem & satelit.",
+        "2027 peningkatan infrastruktur & satelit: $220B USD.",
+        "2028 penggantian sistem embedded: $260B USD.",
+        "2029-2035 testing & koordinasi global: $200B USD.",
+        "2036-2038 migrasi akhir & kesiapsiagaan darurat: $200B USD.",
+        "Total biaya diproyeksikan: $1 TRILIUN USD dunia.",
+        "Risiko sisa diminimalkan jika mitigasi berhasil."
+      ],
+      th: [
+        "ลับสุดยอด: การคาดการณ์การแก้ไข Y2K38 ทั่วโลกกำลังโหลด",
+        "2026 การตรวจสอบ: $120B USD ระบบและอวกาศ",
+        "2027 อัปเกรดโครงสร้างพื้นฐานและดาวเทียม: $220B USD",
+        "2028 การเปลี่ยนระบบฝังตัว: $260B USD",
+        "2029-2035 การทดสอบ & ประสานงานโลก: $200B USD",
+        "2036-2038 การโยกย้ายสุดท้าย & ความพร้อมฉุกเฉิน: $200B USD",
+        "รวมประมาณ: $1 TRILLION USD ทั่วโลก",
+        "ความเสี่ยงที่เหลือลดลงหากการแก้ไขสำเร็จ"
+      ],
+      zh_SG: [
+        "绝密：全球Y2K38缓解预测加载中",
+        "2026 审计阶段：1200亿美元，用于全球系统和太空评估",
+        "2027 基础设施升级及卫星：2200亿美元",
+        "2028 嵌入式系统替换：2600亿美元 航空、交通、物联网",
+        "2029-2035 测试与全球协调：2000亿美元",
+        "2036-2038 最终迁移与应急准备：2000亿美元",
+        "总预计成本：全球1万亿美元",
+        "残留溢出风险将最小化"
+      ],
+      lo: [
+        "ຄວາມລັບ: ການຄາດຄະນະການການປ້ອງກັນ Y2K38 ທົ່ວໂລກກຳລັງໂຫຼດ",
+        "2026 ຂັ້ນຕອນການກວດ: 120 ພັນລ້ານ USD ລະບົບທົ່ວໂລກ ແລະ ອາວະກາດ",
+        "2027 ອັບເກຣດສາທາລະນະແລະດາວດັງ: 220 ພັນລ້ານ USD",
+        "2028 ປ່ຽນລະບົບຝັງຕົວ: 260 ພັນລ້ານ USD",
+        "2029-2035 ການທົດສອບ ແລະການປະສານງານທົ່ວໂລກ: 200 ພັນລ້ານ USD",
+        "2036-2038 ການເຄື່ອນຍ້າຍສຸດທ້າຍ & ການພ້ອມສຸກເສີນ: 200 ພັນລ້ານ USD",
+        "ລວມຄາດຄະເນ: 1 ຕຣິລລຽນ USD ທົ່ວໂລກ",
+        "ຄວາມສ່ຽງທີ່ເຫຼືອຈະຖືກຫຼາຍສຸດ"
+      ],
+      ms: [
+        "RAHSIA: Unjuran mitigasi Y2K38 seluruh dunia sedang dimuat",
+        "2026 audit global: $120B USD sistem & angkasa lepas",
+        "2027 peningkatan infrastruktur & satelit: $220B USD",
+        "2028 penggantian sistem tertanam: $260B USD",
+        "2029-2035 ujian & koordinasi global: $200B USD",
+        "2036-2038 migrasi akhir & kesiapsiagaan kecemasan: $200B USD",
+        "Jumlah dianggarkan: $1 TRILLION USD di seluruh dunia",
+        "Risiko sisa diminimumkan jika mitigasi berjaya"
+      ],
+      fil: [
+        "KLASIPIKADO: Ang mga proyekto ng mitigasyon Y2K38 sa buong mundo ay naglo-load",
+        "2026 audit phase: $120B USD global systems at space",
+        "2027 infrastructure upgrades: $220B USD kasama ang satellites",
+        "2028 embedded system replacement: $260B USD aviation, transport, IoT",
+        "2029-2035 testing & global coordination: $200B USD",
+        "2036-2038 final migration & emergency readiness: $200B USD",
+        "Kabuuang gastos: $1 TRILLION USD worldwide",
+        "Residual overflow risk minimized if mitigation succeeds"
+      ],
+      vi: [
+        "TỰU TRÍCH: Dự báo giảm thiểu Y2K38 toàn cầu đang tải",
+        "2026 audit: 120 tỷ USD hệ thống & không gian",
+        "2027 nâng cấp hạ tầng & vệ tinh: 220 tỷ USD",
+        "2028 thay thế hệ thống nhúng: 260 tỷ USD hàng không, giao thông, IoT",
+        "2029-2035 thử nghiệm & phối hợp toàn cầu: 200 tỷ USD",
+        "2036-2038 di cư cuối & chuẩn bị khẩn cấp: 200 tỷ USD",
+        "Tổng chi phí dự kiến: 1 NGHÌN TỶ USD toàn cầu",
+        "Nguy cơ dư tràn giảm tối đa nếu giảm thiểu thành công"
+      ],
+      my: [
+        "လျှို့ဝှက်ချက်: ကမ္ဘာတစ်ဝှမ်း Y2K38 ပြုပြင်မှု ခန့်မှန်းချက်များ တင်နေသည်",
+        "2026 စစ်ဆေးမှု: $120B USD ကမ္ဘာလုံးဆိုင်ရာ စနစ် & အာကာသ",
+        "2027 အခြေခံအဆောက်အအုံ & ဂြိုဟ်စက်အဆင့်မြှင့်တင်မှု: $220B USD",
+        "2028 embedded system အစားထိုး: $260B USD လေကြောင်း၊ သယ်ယူပို့ဆောင်ရေး၊ IoT",
+        "2029-2035 စမ်းသပ်မှု & ကမ္ဘာတစ်ဝှမ်း ကို-စီမံမှု: $200B USD",
+        "2036-2038 နောက်ဆုံးပြောင်းရွှေ့ခြင်း & အရေးပေါ် ပြင်ဆင်မှု: $200B USD",
+        "စုစုပေါင်းခန့်မှန်း: $1 TRILLION USD ကမ္ဘာလုံးဆိုင်ရာ",
+        "Residual overflow risk လျော့နည်း"
+      ],
+      tet: [
+        "KONFIDENSIAL: Projensaun mitigasaun Y2K38 mundiál está karregadu",
+        "2026 fase audit: $120B USD sistema global & espasu",
+        "2027 melhorias infrastruturas & satélites: $220B USD",
+        "2028 troka sistema embutida: $260B USD aviasaun, transportasaun, IoT",
+        "2029-2035 teste & koordinasaun global: $200B USD",
+        "2036-2038 migrasaun final & prepara emerjénsia: $200B USD",
+        "Total projestadu: $1 TRILLION USD mundiál",
+        "Risku residual minimizadu se mitigasaun sukses"
+      ]
+    };
+
+    // =============================
+    // POPULATE TABLE
+    // =============================
+    const tbody = document.querySelector("#projection-table tbody");
+    projections.forEach((p, i) => {
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td style="color:#0ff;font-weight:bold;font-size:${i===4?'1.4em':''}">${p.phase}</td>
+        <td>${p.timeline}</td>
+        <td class="cost">$${Number(p.cost/1e9).toLocaleString()}B</td>
+        <td class="overflow" style="font-size:1.4em;">
+          ${p.overflow > 0 ? 
+            `<span style="color:#f00;background:rgba(255,0,0,0.2);padding:8px;border-radius:6px;display:block;">💥 $${Number(p.overflow/1e9).toLocaleString()}B</span>` : '-'}
+        </td>
+      `;
+      tbody.appendChild(row);
+    });
+
+    // =============================
+    // COUNTDOWN
+    // =============================
+    const y2k38 = new Date('2038-01-19T03:14:07Z').getTime();
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = y2k38 - now;
+      const days = Math.floor(diff / (1000*60*60*24));
+      const hours = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
+      document.getElementById('countdown').textContent = `${days}d ${hours}h remaining until Y2K38 ZERO HOUR`;
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 3600000);
+
+    // =============================
+    // CHARTS
+    // =============================
+    const costCtx = document.getElementById('costChart').getContext('2d');
+    new Chart(costCtx, {
+      type: 'line',
+      data: {
+        labels: projections.map(p => p.phase),
+        datasets: [
+          { label: 'Mitigation Cost ($B)', data: projections.map(p=>p.cost/1e9), borderColor:'#0ff', backgroundColor:'rgba(0,255,255,0.2)', fill:true, tension:0.4, pointRadius:6 },
+	            { 
+            label: 'Residual Overflow ($B)', 
+            data: projections.map(p=>p.overflow/1e9), 
+            borderColor:'#f00', 
+            backgroundColor:'rgba(255,0,0,0.2)', 
+            fill:true, 
+            tension:0.4, 
+            pointRadius:6 
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { labels: { color:'#fff', font: { size:14 } } },
+          title: { display:true, text:'Global Y2K38 Mitigation vs Residual Overflow', color:'#0ff', font:{size:18} }
+        },
+        scales: {
+          x: { ticks:{color:'#0ff'} },
+          y: { ticks:{color:'#0ff'}, beginAtZero:true }
+        }
+      }
+    });
+
+    const barCtx = document.getElementById('barChart').getContext('2d');
+    new Chart(barCtx, {
+      type: 'bar',
+      data: {
+        labels: projections.map(p => p.phase),
+        datasets: [{
+          label: 'Residual Overflow ($B)',
+          data: projections.map(p=>p.overflow/1e9),
+          backgroundColor: projections.map(p=> p.overflow>0 ? 'rgba(255,0,0,0.7)' : 'rgba(0,255,255,0.4)')
+        }]
+      },
+      options: {
+        responsive:true,
+        plugins: {
+          legend:{ labels:{ color:'#fff', font:{size:14} } },
+          title:{ display:true, text:'2038 Residual Risk Stack', color:'#f00', font:{size:18} }
+        },
+        scales:{
+          x:{ ticks:{ color:'#0ff' } },
+          y:{ ticks:{ color:'#0ff' }, beginAtZero:true }
+        }
+      }
+    });
+
+    // =============================
+    // LIVE FEED SIMULATION
+    // =============================
+    const feedList = document.getElementById('feed-list');
+    const feedMessages = [
+      "Satellite telemetry nominal. No immediate Y2K38 anomalies detected.",
+      "Banking systems audit in progress: 45% completed globally.",
+      "IoT embedded systems replacement: early-stage testing underway.",
+      "Emergency funding pipelines activated: $200B USD approved worldwide.",
+      "Redundant time servers synchronized with UTC standard.",
+      "Critical overflow patch deployed to legacy UNIX nodes.",
+      "Space communication arrays verified post Y2K38 mitigation."
+    ];
+    let feedIndex = 0;
+    setInterval(()=>{
+      const li = document.createElement('li');
+      li.textContent = feedMessages[feedIndex % feedMessages.length];
+      feedList.prepend(li);
+      feedIndex++;
+      if(feedList.childNodes.length > 10) feedList.removeChild(feedList.lastChild);
+    }, 4000);
+
+    // =============================
+    // HOLOGRAM SOUND & SPEECH
+    // =============================
+    const holoAudio = document.getElementById('holo-sound');
+    holoAudio.volume = 0.2;
+    holoAudio.play();
+
+    function speakMessage(lang='en', msgArray=tableNarration['en']){
+      if(!('speechSynthesis' in window)) return;
+      const utterance = new SpeechSynthesisUtterance(msgArray.join('. '));
+      utterance.lang = lang;
+      utterance.rate = 0.9;
+      utterance.pitch = 1.0;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    // Example: speak English + all ASEAN+ languages sequentially
+    const languages = ['en','km','id','th','zh_SG','lo','ms','fil','vi','my','tet'];
+    let langIndex = 0;
+    setInterval(()=>{
+      speakMessage(languages[langIndex], tableNarration[languages[langIndex]]);
+      langIndex = (langIndex + 1) % languages.length;
+    }, 30000); // every 30s speak next language
+  </script>
+  <style>
+    body { background:#000;color:#0ff;font-family:monospace;margin:0;padding:0; }
+    header { text-align:center;padding:1em;background:#111; }
+    table { width:100%;border-collapse:collapse;margin:1em 0;color:#0ff; }
+    th, td { border:1px solid #0ff;padding:0.5em;text-align:left; }
+    .charts-grid { display:flex;flex-wrap:wrap;gap:2em;padding:1em; }
+    .chart-container { flex:1 1 45%; background:#111;padding:1em;border-radius:8px; }
+    #feed-container { background:#111;padding:1em;margin:1em; border-radius:8px; max-height:300px; overflow-y:auto; }
+    .collapse-timeline { background:#111;color:#0ff;padding:1em;margin:1em;border-radius:8px; }
+    .timeline-item { padding:0.5em;border-left:3px solid #0ff;margin:0.5em 0; }
+    .timeline-item.critical { border-color:#f00; }
+    .timeline-item.danger { border-color:#ff0; }
+    .timeline-item .date { font-weight:bold; }
+  </style>
+</body>
+</html>
